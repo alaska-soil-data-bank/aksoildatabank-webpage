@@ -1,0 +1,380 @@
+<section class="hero">
+  <div class="hero-container">
+    <header class="hero-heading">
+      <h1>Alaska Soil Databank</h1>
+
+      <p class="tagline">
+        Alaska soil information, mapping, and data resources.
+      </p>
+
+      <div class="buttons" aria-label="Featured site links">
+        <a href="/soils">Download Maps</a>
+        <a href="/maps">Explore Database</a>
+        <a href="/about">Read Documentation</a>
+      </div>
+    </header>
+
+    <figure class="comparison-figure">
+      <div
+        class="comparison"
+        data-comparison
+        style="--position: 50%;"
+      >
+        <img
+          class="comparison-image"
+          src="/images/hero/aksdb-hero-satellite.webp"
+          alt="Satellite imagery of an Alaska landscape"
+          width="1200"
+          height="676"
+        />
+
+        <img
+          class="comparison-image comparison-overlay"
+          src="/images/hero/aksdb-hero-peat-nsp.webp"
+          alt="Mapped Alaska soil and near-surface permafrost information"
+          width="1200"
+          height="676"
+        />
+
+        <span class="panel-label panel-label-left">Mapped products</span>
+        <span class="panel-label panel-label-right">Satellite imagery</span>
+
+        <div class="divider" aria-hidden="true">
+          <span class="handle">↔</span>
+        </div>
+
+        <input
+          class="comparison-control"
+          type="range"
+          min="0"
+          max="100"
+          value="50"
+          aria-label="Compare mapped soil products with satellite imagery"
+        />
+      </div>
+
+      <figcaption>
+        Example comparison of AKSDB Map products; LEFT: thresholded peat (> 40cm) presence 
+        (brown) and near-surface permafrost presence (blue) in the western Brooks Range. 
+        Imagery © 2026 Maxar Technologies Inc.
+      </figcaption>
+    </figure>
+
+    <div class="overview">
+      <p>
+        The Alaska Soil Databank (AKSDB) is a suite of tabular and geospatial data products 
+        that provide detailed ecological information on soil and near-surface permafrost 
+        characteristics in Alaska and adjacent Canada at high spatial resolution. 
+        We designed the AKSDB with the following features in mind:
+      </p>
+        
+      <ul>
+        <li>  
+          Repeatable and scalable scripted development process to incorporate new field 
+          and remotely sensed data with a regular update cycle.
+		    </li>
+		
+		    <li>
+          Remain flexible to variety of end user applications, including continuous maps 
+          for quantitative statistical analyses and categorical maps for visual 
+          interpretation and study stratification.
+		    </li>
+	    </ul>  	
+
+	  <p>	
+	    The Alaska Soil Databank is organized as a connected system of soil
+      	observations, standards, harmonized databases, and geospatial products.
+        Together, these components support the development, documentation, and
+        delivery of soil information for Alaska. There are two major components to the 
+        Alaska Soil Databank project:
+      </p>
+        
+      <ul>
+        <li>  
+          AKSDB Map
+		</li>
+		
+		<li>
+          AKSDB Database
+		</li>
+	  </ul>  	
+      
+      <p>
+        The AKSDB is developed by a multi-organization collaborative team coordinated 
+        through the Alaska Soil Data Bank Working Group. To become involved in AKSDB 
+        please contact Nic Jelinski (University of Minnesota) or Matt Macander (ABR, Inc.) 
+        for more information.
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll("[data-comparison]").forEach((comparison) => {
+    if (!(comparison instanceof HTMLElement)) return;
+
+    const control = comparison.querySelector(".comparison-control");
+
+    if (!(control instanceof HTMLInputElement)) return;
+
+    const updatePosition = () => {
+      comparison.style.setProperty("--position", `${control.value}%`);
+    };
+
+    control.addEventListener("input", updatePosition);
+    updatePosition();
+  });
+</script>
+
+<style>
+  .hero {
+    padding: 1.2rem 1rem 3rem;
+    background: #ffffff;
+  }
+
+  .hero-container {
+    width: min(100%, 900px);
+    margin-inline: auto;
+  }
+
+  .hero-heading {
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0;
+    color: #292929;
+
+    font-size: clamp(1.7rem, 3vw, 1.95rem);
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .tagline {
+    max-width: 760px;
+    margin: 0.55rem auto 1.1rem;
+
+    color: #333333;
+
+    font-size: 0.98rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .buttons a {
+    display: inline-block;
+    padding: 0.68rem 1.08rem;
+
+    border: 1px solid #333333;
+    border-radius: 4px;
+
+    background: #333333;
+    color: #ffffff;
+
+    font-family:
+      "Open Sans",
+      Arial,
+      Helvetica,
+      sans-serif;
+
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+
+  .buttons a:hover,
+  .buttons a:focus-visible {
+    background: #171717;
+    border-color: #171717;
+  }
+
+  .buttons a:focus-visible {
+    outline: 2px solid #236b99;
+    outline-offset: 3px;
+  }
+
+  .comparison-figure {
+    margin: 1.25rem 0 0;
+  }
+
+  .comparison {
+    --position: 50%;
+
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1200 / 676;
+    overflow: hidden;
+    border: 1px solid #404040;
+    background: #e8e8e8;
+  }
+
+  .comparison-image {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .comparison-overlay {
+    clip-path: inset(0 calc(100% - var(--position)) 0 0);
+  }
+
+  .divider {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--position);
+    z-index: 3;
+
+    width: 2px;
+    background: #ffffff;
+    transform: translateX(-1px);
+    pointer-events: none;
+  }
+
+  .handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 32px;
+    height: 32px;
+
+    display: grid;
+    place-items: center;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    background: rgb(40 40 40 / 82%);
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1;
+
+    transform: translate(-50%, -50%);
+  }
+
+  .comparison-control {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+
+    width: 100%;
+    height: 100%;
+    margin: 0;
+
+    cursor: ew-resize;
+    opacity: 0;
+  }
+
+  .panel-label {
+    position: absolute;
+    bottom: 0.65rem;
+    z-index: 2;
+
+    padding: 0.28rem 0.5rem;
+    border-radius: 2px;
+
+    background: rgb(25 25 25 / 72%);
+    color: #ffffff;
+
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.2;
+    pointer-events: none;
+  }
+
+  .panel-label-left {
+    left: 0.65rem;
+  }
+
+  .panel-label-right {
+    right: 0.65rem;
+  }
+
+  figcaption {
+    padding: 0.62rem 1rem;
+    background: #f1f1f1;
+    color: #555555;
+
+    font-size: 0.86rem;
+    font-weight: 400;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  .overview {
+    margin-top: 1.45rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #cccccc;
+  }
+
+  .overview p {
+    margin: 0;
+    color: #333333;
+
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.55;
+  }
+
+  .overview ul {
+    margin: 1rem 0 1.75rem;
+    padding-left: 1.75rem;
+    }
+
+  .overview li {
+    margin-bottom: 0.25rem;
+    color: #333333;
+
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.55;
+    }
+
+  .overview li:last-child {
+    margin-bottom: 0;
+    }
+
+  .overview p + ul {
+    margin-top: 1rem;
+    }
+
+  @media (max-width: 600px) {
+    .hero {
+      padding-top: 1rem;
+    }
+
+    .buttons {
+      gap: 0.45rem;
+    }
+
+    .buttons a {
+      width: 100%;
+      max-width: 280px;
+      text-align: center;
+    }
+
+    .panel-label {
+      display: none;
+    }
+
+    figcaption {
+      font-size: 0.8rem;
+    }
+  }
+</style>

@@ -1,0 +1,133 @@
+---
+const currentPath = Astro.url.pathname;
+
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/map", label: "Map" },
+  { href: "/database", label: "Database" },
+  { href: "/resources", label: "Resources" },
+];
+
+const isActive = (href: string) =>
+  href === "/"
+    ? currentPath === "/"
+    : currentPath === href || currentPath.startsWith(`${href}/`);
+---
+
+<header class="site-header">
+  <nav class="nav-container" aria-label="Primary navigation">
+    <a class="logo" href="/" aria-label="AK Soil Databank home">
+      <img
+        src="/images/logo/aksdb-logo.png"
+        alt="AK Soil Databank"
+        width="1024"
+        height="235"
+      />
+    </a>
+
+    <div class="links">
+      {
+        links.map((link) => (
+          <a
+            href={link.href}
+            class:list={{ active: isActive(link.href) }}
+            aria-current={isActive(link.href) ? "page" : undefined}
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </div>
+  </nav>
+</header>
+
+<style>
+  .site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #454545;
+  }
+
+  .nav-container {
+    width: min(calc(100% - 2rem), 900px);
+    min-height: 102px;
+    margin-inline: auto;
+    padding-bottom: 0.65rem;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .logo {
+    display: block;
+    flex: 0 0 auto;
+    line-height: 0;
+  }
+
+  .logo img {
+    display: block;
+    width: 345px;
+    height: auto;
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.05rem;
+  }
+
+  .links a {
+    color: #272727;
+
+    font-family:
+      "Open Sans",
+      Arial,
+      Helvetica,
+      sans-serif;
+
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.2;
+
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .links a:hover,
+  .links a:focus-visible,
+  .links a.active {
+    color: #236b99;
+  }
+
+  .links a:focus-visible {
+    outline: 2px solid #236b99;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  @media (max-width: 760px) {
+    .nav-container {
+      min-height: auto;
+      padding-block: 1rem;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .logo img {
+      width: min(345px, 82vw);
+    }
+
+    .links {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.7rem 1.1rem;
+    }
+
+    .links a {
+      font-size: 1rem;
+    }
+  }
+</style>
