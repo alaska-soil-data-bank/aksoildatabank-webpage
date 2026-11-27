@@ -2,11 +2,11 @@
 const currentPath = Astro.url.pathname;
 
 const links = [
-  { href: "/", label: "home" },
-  { href: "/database", label: "database" },
-  { href: "/maps", label: "maps" },
-  { href: "/regional-projects", label: "regional-projects" },
-  { href: "/versions", label: "versions-&-deliverables" },
+  { href: "/", label: "Home" },
+  { href: "/database", label: "Database" },
+  { href: "/maps", label: "Maps" },
+  { href: "/regional-projects", label: "Regional", title: "Regional Projects" },
+  { href: "/versions", label: "Versions", title: "Versions & Deliverables" },
 ];
 
 const isActive = (href: string) =>
@@ -31,6 +31,7 @@ const isActive = (href: string) =>
         links.map((link) => (
           <a
             href={link.href}
+            title={link.title}
             class:list={{ active: isActive(link.href) }}
             aria-current={isActive(link.href) ? "page" : undefined}
           >
@@ -83,14 +84,12 @@ const isActive = (href: string) =>
     color: #272727;
 
     font-family:
-      "JetBrains Mono",
-      ui-monospace,
-      "SF Mono",
-      Menlo,
-      Consolas,
-      monospace;
+      "Open Sans",
+      Arial,
+      Helvetica,
+      sans-serif;
 
-    font-size: 1rem;
+    font-size: 1.1rem;
     font-weight: 400;
     line-height: 1.2;
 
@@ -110,7 +109,7 @@ const isActive = (href: string) =>
     border-radius: 2px;
   }
 
-  @media (max-width: 920px) {
+  @media (max-width: 760px) {
     .nav-container {
       min-height: auto;
       padding-block: 1rem;
