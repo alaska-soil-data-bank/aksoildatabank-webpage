@@ -6,8 +6,9 @@ description: AKSDB-Point profile database and AKSDB-Schema relational data model
 
 # AKSDB Database & Relational Schema Hub
 
-Welcome to the central technical hub for the **Alaska Soil Data Bank Profile Database (`AKSDB-Point`)** and the **Relational Schema Engine (`AKSDB-Schema`)**.
+Welcome to the central technical hub for the **Alaska Soil Data Bank Profile Database (`AKSDB-Point`)** and **Relational Schema Engine (`AKSDB-Schema`)**.
 
+<!--
 ---
 
 <aside class="callout">
@@ -21,6 +22,7 @@ Welcome to the central technical hub for the **Alaska Soil Data Bank Profile Dat
 </aside>
 
 ---
+-->
 
 ## 1. AKSDB-Point Overview (`v0.1.1`)
 
