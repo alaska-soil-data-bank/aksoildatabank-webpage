@@ -4,7 +4,7 @@ title: Database | AK Soil Databank
 description: AKSDB-Point profile database and AKSDB-Schema relational data model.
 ---
 
-# AKSDB Database & Relational Schema Hub
+# AKSDB Database & Relational Schema
 
 Welcome to the central technical hub for the **Alaska Soil Data Bank Profile Database (`AKSDB-Point`)** and **Relational Schema Engine (`AKSDB-Schema`)**.
 

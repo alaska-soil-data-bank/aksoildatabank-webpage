@@ -6,8 +6,9 @@ description: Alaska-DSM 10m statewide digital soil maps and spatial products.
 
 # Alaska-DSM 10m: Statewide Digital Soil Mapping & Spatial Products
 
-Welcome to the spatial products portal for the **Alaska Soil Data Bank (AKSDB)**. This hub provides access to high-resolution (10 m) statewide predictions of permafrost dynamics, peatland extent, soil organic carbon (SOC) stocks, and USDA Soil Taxonomy classes across Alaska.
+Welcome to the spatial products portal for the **Alaska Soil Data Bank (AKSDB)**. This hub provides access to high-resolution (10 m) statewide predictions of near-surface permafrost, shallow and deep peat, and US Soil Taxonomy classes across Alaska.
 
+<!-- 
 ---
 
 ## 🚀 Quick Access & Interactive Tools
@@ -77,6 +78,7 @@ The `Alaska-DSM 10m` predictive modeling framework combines nationwide point dat
 │                (Hosted on Box, AWS S3, and maps.aksoildatabank.org)                     │
 └─────────────────────────────────────────────────────────────────────────────────────────┘
 ```
+--> 
 
 ---
 
@@ -87,8 +89,7 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 | Release Version | Target Date | Spatial Resolution | CRS Projection | Data Access Endpoints | Associated Manuscripts & Specs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`v0.1.7`** *(Current)* | Oct 2026 | 10 m | EPSG:3338 | • [Box COG Mirror](https://box.com)<br>• [GitHub Code](https://github.com) | • **Changelog:** `CHANGELOG.md`<br>• **Draft Paper:** [ESSD 10m Spatial Grids](/versions#spatial-products) |
-| **`v0.2.0`** *(Beta)* | Dec 2026 | 10 m | EPSG:3338 | • [Zenodo Pre-Release](https://zenodo.org)<br>• [GEE Viewer](https://maps.aksoildatabank.org) | • **Data Descriptor:** *ESSD (In Prep)* |
-| **`v1.0.0`** *(Public)* | Q2 2027 | 10 m | EPSG:3338 | • [NSF Arctic Data Center Vault](https://arcticdata.io)<br>• [Zenodo DOI](https://zenodo.org) | • **Journal Article:** *Earth System Science Data* |
+| **`v1.0.0`** *(Public)* | Q2 2027 | 10 m | EPSG:3338 | • [NSF Arctic Data Center Vault](https://arcticdata.io) *forthcoming*<br> • [Zenodo DOI](https://zenodo.org) *forthcoming* | • **Journal Target:** *Earth System Science Data* |
 
 ---
 
@@ -97,7 +98,7 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 ```bibtex
 @dataset{aksdb_dsm_10m_2026,
   author       = {Jelinski, Nicolas A. and Contributors},
-  title        = {Alaska Soil Data Bank (Alaska-DSM 10m): Statewide 10-meter Digital Soil Maps of Permafrost, Peatlands, and Carbon Stocks},
+  title        = {Alaska Soil Data Bank (Alaska-DSM 10m): Statewide 10-meter Digital Soil Maps of Near-Surface Permafrost, Peat Distribution, and US Soil Taxonomy Classes},
   publisher    = {Zenodo},
   version      = {v0.1.7},
   year         = {2026},
