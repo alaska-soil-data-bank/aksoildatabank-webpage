@@ -54,7 +54,7 @@ High-resolution regional data rescue, local mapping, and community-partnered soi
 
 | Regional Project | Current Version | Access Level | Primary Data & Map Endpoints | Associated Documentation & Scratchpad |
 | :--- | :--- | :--- | :--- | :--- |
-| **Lower Kenai Peatlands** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• GEE Layer | • **Project Page:** [Lower Kenai Overview](/regional-projects/lower-kenai)<br>• **Scratchpad:** Obsidian Field Notes |
-| **Bonanza Creek LTER** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• LTER Portal | • **Project Page:** [Bonanza Creek Overview](/regional-projects/bonanza-creek)<br>• **Scratchpad:** Boreal Soil Matrix Notes |
-| **Nunapitchuk Cryo-Grids** | **v0.1.0** | **Restricted** (Community Governance) | • Metadata Portal | • **Project Page:** [Nunapitchuk Metadata](/regional-projects/nunapitchuk)<br>• **Data Agreement:** Community Governance Policy |
-| **Tundra-SC Synthesis** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• Synthesis Repository | • **Project Page:** [Tundra-SC Overview](/regional-projects/tundra-sc)<br>• **Paper Draft:** Tundra-SC Synthesis Manuscript |
+| **Lower Kenai Peatlands** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• GEE Layer | • **Project Page:** [Lower Kenai Overview](/projects/lower-kenai)<br>• **Scratchpad:** Obsidian Field Notes |
+| **Bonanza Creek LTER** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• LTER Portal | • **Project Page:** [Bonanza Creek Overview](/projects/bonanza-creek)<br>• **Scratchpad:** Boreal Soil Matrix Notes |
+| **Nunapitchuk Cryo-Grids** | **v0.1.0** | **Restricted** (Community Governance) | • Metadata Portal | • **Project Page:** [Nunapitchuk Metadata](/projects/nunapitchuk)<br>• **Data Agreement:** Community Governance Policy |
+| **Tundra-SC Synthesis** | **v0.1.0** | **Public** (CC-BY 4.0) | • Box Data Package<br>• Synthesis Repository | • **Project Page:** [Tundra-SC Overview](/projects/tundra-sc)<br>• **Paper Draft:** Tundra-SC Synthesis Manuscript |
