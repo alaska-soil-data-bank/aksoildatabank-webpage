@@ -42,7 +42,7 @@ Statewide 10 m resolution spatial predictions of near-surface permafrost, peatla
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **Alaska-DSM 10m**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• Map Explorer | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Changelog:** View CHANGELOG.md |
+| **Alaska-DSM 10m**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• Map Explorer | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link](https://www.overleaf.com/project/6b09e908d00fdaea4b1dd928/share#16bbe9065196c924e3cfd5d167c69aa054e754dd0c70a298), [Git Audit Log](https://github.com/alaska-soil-data-bank/manuscript-M084-aksdb-alaska-dsm-10m/commits/main/main.tex)<br>• **Changelog:** View CHANGELOG.md |
 
 * **Modeling Stack:** 3-model machine learning ensemble (CatBoost + Random Forest + GBM) trained on 175 terrain, Dynamic World, and disturbance covariates under non-soil mask v5.
 
