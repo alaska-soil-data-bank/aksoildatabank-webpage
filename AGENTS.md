@@ -7,11 +7,11 @@ is needed. Full design history and architecture decisions live in
 `HANDOFF.md` — consult it before large structural changes.
 
 Site architecture (from `_drafts/landing-page-setup-guide.md`) is a flat
-5-tab nav: Home `/`, Database `/database`, Maps `/maps`, Projects
-`/projects` (+ `/projects/<slug>`), Versions `/versions`. Built so far:
+5-tab nav: Home `/`, Database `/database`, Maps `/maps`, Regional Projects
+`/regional-projects` (+ `/regional-projects/<slug>`), Versions `/versions`. Built so far:
 `src/pages/index.astro` and `src/pages/versions.md`. Markdown pages use
 `src/layouts/PageLayout.astro` and support `## Heading {#id}` anchors
-(enabled in `astro.config.mjs`). `/database`, `/maps`, `/projects/*`,
+(enabled in `astro.config.mjs`). `/database`, `/maps`, `/regional-projects/*`,
 `/about`, `/contact`, and `/drafts/*.pdf` don't exist yet and will 404.
 The "Explore Maps" hero button links externally to
 `https://maps.aksoildatabank.org`.
