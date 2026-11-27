@@ -1,0 +1,44 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import EmailLink from "../components/EmailLink.astro";
+---
+
+<PageLayout
+  title="Contact | AK Soil Databank"
+  description="Contact the Alaska Soil Data Bank Working Group co-chairs."
+>
+  <h1>Contact</h1>
+
+  <p>
+    For questions about the Alaska Soil Data Bank, or to become involved,
+    please contact the Alaska Soil Data Bank Working Group Co-Chairs:
+  </p>
+
+  <ul class="contacts">
+    <li>
+      <a href="https://swac.umn.edu/people/nic-jelinski">Nic Jelinski</a><br />
+      Co-Chair, Alaska Soil Data Bank Working Group<br />
+      University of Minnesota<br />
+      <EmailLink user="jeli0026" domain="umn.edu" />
+    </li>
+    <li>
+      <a href="https://www.uaf.edu/afes/about/directory/profile.php?first=Megan&last=Andersen"
+        >Megan Andersen</a
+      ><br />
+      Co-Chair, Alaska Soil Data Bank Working Group<br />
+      University of Alaska Fairbanks<br />
+      <EmailLink user="mandersen3" domain="alaska.edu" />
+    </li>
+  </ul>
+</PageLayout>
+
+<style>
+  :global(.prose) .contacts {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .contacts li {
+    margin-bottom: 1.2rem;
+  }
+</style>

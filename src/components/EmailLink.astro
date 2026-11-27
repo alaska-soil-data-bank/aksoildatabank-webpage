@@ -1,0 +1,25 @@
+---
+// Spam-resistant email link. The address is never written into the HTML as
+// "user@domain"; a small script assembles a normal clickable mailto: link in
+// the browser. Without JavaScript, visitors see "user [at] domain" instead.
+//
+// Usage: <EmailLink user="jeli0026" domain="umn.edu" />
+interface Props {
+  user: string;
+  domain: string;
+}
+
+const { user, domain } = Astro.props;
+---
+
+<a class="email-link" data-email-user={user} data-email-domain={domain}
+  >{user} [at] {domain}</a
+>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>("a[data-email-user]").forEach((link) => {
+    const address = `${link.dataset.emailUser}@${link.dataset.emailDomain}`;
+    link.href = `mailto:${address}`;
+    link.textContent = address;
+  });
+</script>

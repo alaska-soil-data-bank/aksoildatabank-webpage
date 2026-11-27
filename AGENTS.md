@@ -10,13 +10,15 @@ Site architecture (from `_drafts/landing-page-setup-guide.md`, since
 extended) is a flat 6-tab nav: Home `/`, Database `/database`, Maps `/maps`,
 Projects `/projects` (+ `/projects/<slug>`), Versions `/versions`, Policies
 `/policies`. Built so far (all in `src/pages/`): `index.astro`,
-`database.md`, `maps.md`, `versions.md`, `ai-policy.md`, `policies/index.md`,
+`database.md`, `maps.md`, `contact.astro`, `versions.md`, `ai-policy.md`, `policies/index.md`,
 `projects/index.md`, `projects/lower-kenai.md`, `projects/bonanza-creek.md`.
 Markdown pages use `src/layouts/PageLayout.astro` and support
 `## Heading {#id}` anchors (enabled in `astro.config.mjs`). Callout boxes use
 `<aside class="callout">` (Starlight `:::note` syntax is NOT supported and
 silently drops content). Not yet built (will 404): other `/projects/*`,
-`/about`, `/contact`, `/drafts/*.pdf`. Nav stacks under the logo below 880px.
+`/about`, `/drafts/*.pdf`. Nav stacks under the logo below 880px.
+Email addresses go through `src/components/EmailLink.astro` (assembled by JS
+so no raw `user@domain` appears in the HTML).
 The "Explore Maps" hero button links externally to
 `https://maps.aksoildatabank.org`.
 
