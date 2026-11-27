@@ -54,8 +54,19 @@
         />
       </div>
 
+      <ul class="map-legend" aria-label="Mapped products legend">
+        <li>
+          <span class="swatch swatch-permafrost" aria-hidden="true"></span>
+          Near-surface permafrost (&lt; 2 m depth) present
+        </li>
+        <li>
+          <span class="swatch swatch-peat" aria-hidden="true"></span>
+          Deep peat (&gt; 40 cm) present
+        </li>
+      </ul>
+
       <figcaption>
-        Example comparison of AKSDB Map products; LEFT: thresholded peat (> 40cm) presence 
+        Example comparison of AKSDB Map products; LEFT: thresholded peat (> 40 cm) presence 
         (brown) and near-surface permafrost presence (blue) in the western Brooks Range. 
         Imagery © 2026 Maxar Technologies Inc.
       </figcaption>
@@ -305,6 +316,44 @@
 
   .panel-label-right {
     right: 0.65rem;
+  }
+
+  .map-legend {
+    margin: 0;
+    padding: 0.6rem 1rem 0;
+    list-style: none;
+    background: #f1f1f1;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.6rem;
+
+    color: #333333;
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+
+  .map-legend li {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .swatch {
+    flex: 0 0 auto;
+    width: 1.05rem;
+    height: 1.05rem;
+    border: 1px solid rgb(0 0 0 / 35%);
+    border-radius: 2px;
+  }
+
+  .swatch-permafrost {
+    background: #1c5aa6;
+  }
+
+  .swatch-peat {
+    background: #331c05;
   }
 
   figcaption {
