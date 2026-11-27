@@ -6,14 +6,17 @@ builds and publishes on every push to `main`, so no separate deploy step
 is needed. Full design history and architecture decisions live in
 `HANDOFF.md` — consult it before large structural changes.
 
-Site architecture (from `_drafts/landing-page-setup-guide.md`) is a flat
-5-tab nav: Home `/`, Database `/database`, Maps `/maps`, Projects
-`/projects` (+ `/projects/<slug>`), Versions `/versions`. Built so far:
-`index.astro`, `versions.md`, `projects/index.md`, `projects/lower-kenai.md`,
-`projects/bonanza-creek.md` (all in `src/pages/`). Markdown pages use
-`src/layouts/PageLayout.astro` and support `## Heading {#id}` anchors
-(enabled in `astro.config.mjs`). `/database`, `/maps`, other `/projects/*`,
-`/about`, `/contact`, and `/drafts/*.pdf` don't exist yet and will 404.
+Site architecture (from `_drafts/landing-page-setup-guide.md`, since
+extended) is a flat 6-tab nav: Home `/`, Database `/database`, Maps `/maps`,
+Projects `/projects` (+ `/projects/<slug>`), Versions `/versions`, Policies
+`/policies`. Built so far (all in `src/pages/`): `index.astro`,
+`database.md`, `maps.md`, `versions.md`, `ai-policy.md`, `policies/index.md`,
+`projects/index.md`, `projects/lower-kenai.md`, `projects/bonanza-creek.md`.
+Markdown pages use `src/layouts/PageLayout.astro` and support
+`## Heading {#id}` anchors (enabled in `astro.config.mjs`). Callout boxes use
+`<aside class="callout">` (Starlight `:::note` syntax is NOT supported and
+silently drops content). Not yet built (will 404): other `/projects/*`,
+`/about`, `/contact`, `/drafts/*.pdf`. Nav stacks under the logo below 880px.
 The "Explore Maps" hero button links externally to
 `https://maps.aksoildatabank.org`.
 
