@@ -16,8 +16,8 @@ The **Alaska Soil Data Bank (AKSDB)** portfolio spans both **Statewide Flagship 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`aksdb-point`** | **Statewide Soil Profile Database** | Statewide Alaska | 8,000+ Profiles / 35,000+ Samples | **[Explore Database & Schema →](/database)** | Public (CC-BY 4.0) |
 | **`alaska-dsm-10m`** | **Statewide 10 m Digital Soil Mapping** | Statewide Alaska (1.5M km²) | 10 m Spatial Grids (COG) | **[Explore Spatial Maps →](/maps)** | Public (CC-BY 4.0) |
-| **`lower-kenai-peatlands`** | **Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project →](/projects/lower-kenai)** | Public (CC-BY 4.0) |
-| **`bonanza-creek-lter`** | **Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project →](/projects/bonanza-creek)** | Public (CC-BY 4.0) |
+| **`lower-kenai-peatlands`** | **Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project →] <!-- (/projects/lower-kenai)** --> | Public (CC-BY 4.0) |
+| **`bonanza-creek-lter`** | **Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project →] <!-- (/projects/bonanza-creek)** --> | Public (CC-BY 4.0) |
 
 ---
 
@@ -44,12 +44,12 @@ Regional projects focus on high-density data rescue, local partnerships, specifi
 ### Lower Kenai Peatland Synthesis and Carbon Mapping (`lower-kenai-peatlands`)
 * **Location:** Lower Kenai Peninsula, Southcentral Alaska.
 * **Focus:** Peatland distribution, peat depth, and peatland carbon stocks.
-* **Crosslinks:** **[Read Lower Kenai Peatland Project Documentation →](/projects/lower-kenai)**
+* **Crosslinks:** **[Read Lower Kenai Peatland Project Documentation →] <!-- (/projects/lower-kenai)** -->
 
 ### Bonanza Creek LTER Dynamic Soil Properties (DSP) Project (`bonanza-creek-lter`)
 * **Location:** Interior Alaska Boreal Forest (Tanana Flats, Caribou-Poker Creeks Research Watershed).
 * **Focus:** Long-term data rescue and harmonization, integration of dynamic temperature and moisture datasets.
-* **Corsslinks:** **[Read Bonanza Creek LTER DSP Project Documentation →](/projects/bonanza-creek)**
+* **Corsslinks:** **[Read Bonanza Creek LTER DSP Project Documentation →] <!-- (/projects/bonanza-creek)** -->
 
 ---
 
