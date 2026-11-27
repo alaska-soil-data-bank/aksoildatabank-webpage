@@ -3,9 +3,10 @@ const currentPath = Astro.url.pathname;
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/map", label: "Map" },
   { href: "/database", label: "Database" },
-  { href: "/resources", label: "Resources" },
+  { href: "/maps", label: "Maps" },
+  { href: "/projects", label: "Projects", title: "Regional Projects" },
+  { href: "/versions", label: "Versions", title: "Versions & Deliverables" },
 ];
 
 const isActive = (href: string) =>
@@ -30,6 +31,7 @@ const isActive = (href: string) =>
         links.map((link) => (
           <a
             href={link.href}
+            title={link.title}
             class:list={{ active: isActive(link.href) }}
             aria-current={isActive(link.href) ? "page" : undefined}
           >

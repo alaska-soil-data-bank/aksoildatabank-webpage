@@ -6,11 +6,14 @@ builds and publishes on every push to `main`, so no separate deploy step
 is needed. Full design history and architecture decisions live in
 `HANDOFF.md` — consult it before large structural changes.
 
-Only `src/pages/index.astro` exists — there are no `/map`, `/database`,
-`/resources`, `/soils`, `/maps`, `/about`, or `/contact` pages yet. Several
-links in `Navbar.astro`, `Hero.astro`, and `Footer.astro` still point to
-these not-yet-created routes and will 404 until those pages are built.
-Known exception: the "Explore Maps" hero button links externally to
+Site architecture (from `_drafts/landing-page-setup-guide.md`) is a flat
+5-tab nav: Home `/`, Database `/database`, Maps `/maps`, Projects
+`/projects` (+ `/projects/<slug>`), Versions `/versions`. Built so far:
+`src/pages/index.astro` and `src/pages/versions.md`. Markdown pages use
+`src/layouts/PageLayout.astro` and support `## Heading {#id}` anchors
+(enabled in `astro.config.mjs`). `/database`, `/maps`, `/projects/*`,
+`/about`, `/contact`, and `/drafts/*.pdf` don't exist yet and will 404.
+The "Explore Maps" hero button links externally to
 `https://maps.aksoildatabank.org`.
 
 We are adding links, dropdowns, and destination pages incrementally,
