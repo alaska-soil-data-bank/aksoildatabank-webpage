@@ -11,18 +11,18 @@ Welcome to the spatial products portal for the **Alaska Soil Data Bank (AKSDB)**
 <!-- 
 ---
 
-## 🚀 Quick Access & Interactive Tools
+## Quick Access & Interactive Tools
 
 | Resource | Description | Endpoint Link |
 | :--- | :--- | :--- |
-| 🗺️ **Interactive Web GIS** | Explore 10m statewide prediction rasters online in Earth Engine. | **[Launch Web Map App](https://maps.aksoildatabank.org)** |
-| 📦 **Download Raster COGs** | Access raw Cloud-Optimized GeoTIFFs (COGs) for GIS analysis. | **[Box Public COG Mirror](https://box.com)** \| **[Zenodo Archive](https://zenodo.org)** |
-| 📜 **Model Code & Pipelines** | Machine learning ensemble code and non-soil mask v5 scripts. | **[GitHub Repository](https://github.com)** |
-| 📄 **Manuscript Draft** | Read live working paper draft on 10m spatial modeling protocols. | **[View Overleaf Draft & Audit Log](/versions#spatial-products)** |
+| **Interactive Web GIS** | Explore 10m statewide prediction rasters online in Earth Engine. | **[Launch Web Map App](https://maps.aksoildatabank.org)** |
+| **Download Raster COGs** | Access raw Cloud-Optimized GeoTIFFs (COGs) for GIS analysis. | **[Box Public COG Mirror](https://box.com)** \| **[Zenodo Archive](https://zenodo.org)** |
+| **Model Code & Pipelines** | Machine learning ensemble code and non-soil mask v5 scripts. | **[GitHub Repository](https://github.com)** |
+| **Manuscript Draft** | Read live working paper draft on 10m spatial modeling protocols. | **[View Overleaf Draft & Audit Log](/versions#spatial-products)** |
 
 ---
 
-## 📊 Overview of Spatial Products (`Alaska-DSM 10m v0.1.7`)
+## Overview of Spatial Products (`Alaska-DSM 10m v0.1.7`)
 
 The `Alaska-DSM 10m` framework produces high-latitude digital soil maps at **10-meter spatial resolution** projected in **Alaska Albers Equal Area (EPSG:3338)**. All raster products are served as Cloud-Optimized GeoTIFFs (COGs) for seamless web streaming and desktop GIS integration.
 
@@ -49,7 +49,7 @@ The `Alaska-DSM 10m` framework produces high-latitude digital soil maps at **10-
 
 ---
 
-## 🛠️ Predictive Modeling Architecture
+## Predictive Modeling Architecture
 
 The `Alaska-DSM 10m` predictive modeling framework combines nationwide point data from `AKSDB-Point v0.1.1` with a multi-sensor environmental covariate stack.
 
@@ -82,7 +82,7 @@ The `Alaska-DSM 10m` predictive modeling framework combines nationwide point dat
 
 ---
 
-## 🔄 Versioning & Product Lineage
+## Versioning & Product Lineage
 
 For detailed version tracking, checksums, and permanent DOIs across releases, visit the **[Master Versions & Deliverables Page](/versions#spatial-products)**.
 
@@ -93,7 +93,7 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 
 ---
 
-## 📖 Recommended Citation
+## Recommended Citation
 
 ```bibtex
 @dataset{aksdb_dsm_10m_2026,
@@ -109,6 +109,6 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 
 ---
 
-## 🤖 AI & Computational Governance Notice
+## AI & Computational Governance Notice
 
 All spatial prediction models, non-soil masking scripts, and covariate extraction pipelines are deterministically generated using open-source Python and R scripts. LLMs are used strictly for code debugging and workflow documentation; all predictive modeling decisions, validation protocols, and scientific manuscript writing are 100% human-directed and auditable. See our **[AI & Computational Assistance Policy](/ai-policy)** for full transparency standards.
