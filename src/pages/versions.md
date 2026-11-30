@@ -18,7 +18,7 @@ The relational data model, orthogonal method-facet taxonomy, SKOS domain vocabul
 
 | Component / Target | Current Version | Release Status | Primary Code & Spec Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **AKSDB-Schema**<br>*(Relational Data Model)* | **v0.2.1** | Active Dev | • GitHub Schema Repo<br>• Zenodo Archive Placeholder | • **Draft Outline:** [Data Model](/drafts/paper-1-schema.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Schema Specification:** Zenodo Tech Report PDF |
+| **`aksdb-schema`**<br>*(Relational Data Model)* | **v0.2.1** | Active Dev | • GitHub Schema Repo<br>• Zenodo Archive Placeholder | • **Draft Outline:** [Data Model](/drafts/paper-1-schema.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Schema Specification:** Zenodo Tech Report PDF |
 
 * **Key Innovations:** 16 normalized relational tables, `horizon_component` sub-horizon facies decoupling, 5-facet analytical method encoding, and JSON 2D pedon morphology models.
 
@@ -30,7 +30,7 @@ The harmonized compilation of harmonized historical, thesis, agency, and researc
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **aksdb-point**<br> | **v0.1.1** | Candidate Build | • GitHub Ingest Repo<br>• Box GeoPackage Download (for `aksdb-point-public` br>• NSF Arctic Data Center Vault (for `aksdb-point-public`) | • **Draft Outline:** [Point Data Descriptor](/drafts/paper-2-point-data.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Journal Target:** *Earth System Science Data (ESSD)* |
+| **`aksdb-point`**<br> | **v0.1.1** | Candidate Build | • GitHub Ingest Repo<br>• Box GeoPackage Download (for `aksdb-point-public` br>• NSF Arctic Data Center Vault (for `aksdb-point-public`) | • **Draft Outline:** [Point Data Descriptor](/drafts/paper-2-point-data.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Journal Target:** *Earth System Science Data (ESSD)* |
 
 * **Database Coverage:** > 35,000+ profiles harmonized through a 7-stage curation pipeline with deterministic UUIDv5 record provenance and CRediT curator attribution.
 
@@ -42,7 +42,7 @@ Statewide 10 m resolution spatial predictions of near-surface permafrost, peatla
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **Alaska-DSM 10m**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• Map Explorer | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link](https://www.overleaf.com/project/6b09e908d00fdaea4b1dd928/share#16bbe9065196c924e3cfd5d167c69aa054e754dd0c70a298), [Git Audit Log](https://github.com/alaska-soil-data-bank/manuscript-M084-aksdb-alaska-dsm-10m/commits/main/main.tex)<br>• **Changelog:** View CHANGELOG.md |
+| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• Map Explorer | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link](https://www.overleaf.com/project/6b09e908d00fdaea4b1dd928/share#16bbe9065196c924e3cfd5d167c69aa054e754dd0c70a298), [Git Audit Log](https://github.com/alaska-soil-data-bank/manuscript-M084-aksdb-alaska-dsm-10m/commits/main/main.tex)<br>• **Changelog:** View CHANGELOG.md |
 
 * **Modeling Stack:** 3-model machine learning ensemble (CatBoost + Random Forest + GBM) trained on 175 terrain, Dynamic World, and disturbance covariates under non-soil mask v5.
 
