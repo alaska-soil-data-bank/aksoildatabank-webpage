@@ -48,7 +48,7 @@ The **Alaska Soil Data Bank Point Database (`AKSDB-Point`)** is a harmonized, mo
 
 ## 3. Technical Documentation & Developer Resources
 
-* **Schema Specification:** Download the full field-by-field AKSDB Schema v0.2.1 Data Dictionary. *In production as of 27NOV2026*
+* **Schema Specification:** [View the full field-by-field AKSDB Schema v0.2.1 Data Dictionary](/database/schema-reference). *In production as of 27NOV2026*
 * **Zenodo Technical Report:** Read the v0.2.1 Schema & Vocabulary Manual. *In production as of 27NOV2026*
 * **GitHub Repository:** Access ingestion scripts, validation tools, and vocabularies.
 

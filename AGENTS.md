@@ -17,6 +17,9 @@ Markdown pages use `src/layouts/PageLayout.astro` and support
 `<aside class="callout">` (Starlight `:::note` syntax is NOT supported and
 silently drops content). Not yet built (will 404): other `/projects/*`,
 `/about`, `/drafts/*.pdf`. Nav stacks under the logo below 880px.
+`src/pages/database/schema-reference.md` is GENERATED from the schema
+report by `python3 scripts/import_schema_reference.py` (see its docstring);
+never edit it by hand. It also copies the ERD to `public/images/schema/`.
 Email addresses go through `src/components/EmailLink.astro` (assembled by JS
 so no raw `user@domain` appears in the HTML).
 The "Explore Maps" hero button links externally to

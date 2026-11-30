@@ -155,6 +155,31 @@ const pageDescription = description ?? frontmatter.description;
     background: #eef4f8;
   }
 
+  .prose :global(img) {
+    height: auto;
+    margin: 0.4rem 0 1.2rem;
+  }
+
+  /* Title block of generated documents (scripts/import_schema_reference.py). */
+  .prose :global(.doc-subtitle) {
+    margin: -0.4rem 0 0.2rem;
+    color: #444444;
+    font-size: 1.05rem;
+  }
+
+  .prose :global(.doc-date) {
+    color: #6a6a6a;
+    font-size: 0.85rem;
+  }
+
+  /* Pandoc "Part" headings: a ruled divider between major sections. */
+  .prose :global(h2.part) {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 2px solid #454545;
+    font-size: clamp(1.5rem, 2.6vw, 1.75rem);
+  }
+
   .prose :global(.callout-title) {
     margin-bottom: 0.4rem;
     color: #184d70;
