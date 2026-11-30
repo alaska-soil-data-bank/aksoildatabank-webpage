@@ -23,10 +23,10 @@ This policy outlines where AI assistance is transparently integrated into comput
 
 Generative AI and LLM tools are utilized as software development accelerators, brainstorming partners, and technical documentation assistants. Permitted uses include:
 
-* 💻 **Code & Scripting Infrastructure:** Writing and optimizing Python, R, SQL, and Bash scripts for data ingestion, schema validation, geospatial transformations, and automated GitHub Actions workflows.
-* 🏗️ **Technical Schema & Data Modeling:** Brainstorming table relational structures, drafting JSON schemas for 2D pedon vector models, and constructing initial crosswalk dictionaries (e.g., WoSIS to AKSDB method alignments).
-* 🌐 **Web Infrastructure & Layout Templating:** Drafting website layouts, Astro component structures, Markdown pages (`.md`), and standard operational documentation that requires continuous automated updating.
-* 📝 **Summarization & Material Consolidation:** Consolidating extensive technical specifications, summarizing multi-document software release notes, and refining developer handoff guides (`CLAUDE.md`, `README.md`).
+* **Code & Scripting Infrastructure:** Writing and optimizing Python, R, SQL, and Bash scripts for data ingestion, schema validation, geospatial transformations, and automated GitHub Actions workflows.
+* **Technical Schema & Data Modeling:** Brainstorming table relational structures, drafting JSON schemas for 2D pedon vector models, and constructing initial crosswalk dictionaries (e.g., WoSIS to AKSDB method alignments).
+* **Web Infrastructure & Layout Templating:** Drafting website layouts, Astro component structures, Markdown pages (`.md`), and standard operational documentation that requires continuous automated updating.
+* **Summarization & Material Consolidation:** Consolidating extensive technical specifications, summarizing multi-document software release notes, and refining developer handoff guides (`CLAUDE.md`, `README.md`).
 
 ---
 
@@ -34,10 +34,10 @@ Generative AI and LLM tools are utilized as software development accelerators, b
 
 To guarantee that scientific conclusions, pedological interpretations, and prose remain 100% authentic and accountable, the following strict boundaries are enforced:
 
-* 🚫 **No AI-Generated Scientific Manuscripts:** Generative AI is **strictly prohibited** from writing prose, drafting sections, or generating content for peer-reviewed journal manuscripts (e.g., submissions to *Computers & Geosciences*, *Earth System Science Data*, or *Environmental Research Letters*).
-* 🧠 **Outlining & Brainstorming Only:** LLMs may be used during the initial conceptual phase to brainstorm section headings or review outline completeness. Once manuscript writing begins, all prose, synthesis, and discussion are authored entirely by human researchers.
-* 🔍 **Auditable Writing Trail:** All working manuscript drafts are developed in public Overleaf projects synced directly to public GitHub repositories. Line-by-line Git commit logs provide an immutable, timestamped audit trail proving human authorship, thought evolution, and editing history.
-* 📊 **No Synthetic Data Generation:** Generative AI tools are strictly forbidden from fabricating, imputing, or synthesizing soil profile observations, laboratory properties, spatial prediction rasters, or validation statistics. All data products are strictly grounded in empirical observations and transparent mathematical models.
+* **No AI-Generated Scientific Manuscripts:** Generative AI is **strictly prohibited** from writing prose, drafting sections, or generating content for peer-reviewed journal manuscripts (e.g., submissions to *Computers & Geosciences*, *Earth System Science Data*, or *Environmental Research Letters*).
+* **Outlining & Brainstorming Only:** LLMs may be used during the initial conceptual phase to brainstorm section headings or review outline completeness. Once manuscript writing begins, all prose, synthesis, and discussion are authored entirely by human researchers.
+* **Auditable Writing Trail:** All working manuscript drafts are developed in public Overleaf projects synced directly to public GitHub repositories. Line-by-line Git commit logs provide an immutable, timestamped audit trail proving human authorship, thought evolution, and editing history.
+* **No Synthetic Data Generation:** Generative AI tools are strictly forbidden from fabricating, imputing, or synthesizing soil profile observations, laboratory properties, spatial prediction rasters, or validation statistics. All data products are strictly grounded in empirical observations and transparent mathematical models.
 
 ---
 
