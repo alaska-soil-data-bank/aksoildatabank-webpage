@@ -12,7 +12,7 @@ Following open-science standards, components evolve on decoupled semantic versio
 
 ---
 
-## 1. Schema & Data Model (**`AKSDB-Schema`**) {#schema}
+## 1. Schema & Data Model (**`aksdb-schema`**) {#schema}
 
 The relational data model, orthogonal method-facet taxonomy, SKOS domain vocabularies, and 2D pedon vector specifications.
 
@@ -24,7 +24,7 @@ The relational data model, orthogonal method-facet taxonomy, SKOS domain vocabul
 
 ---
 
-## 2. Point Database (AKSDB-Point) {#point-data}
+## 2. Point Database (**`aksdb-point` & `aksdb-point-public`**) {#point-data}
 
 The harmonized compilation of harmonized historical, thesis, agency, and research soil profile observations across Alaska.
 
@@ -36,7 +36,7 @@ The harmonized compilation of harmonized historical, thesis, agency, and researc
 
 ---
 
-## 3. Spatial Products (Alaska-DSM 10m) {#spatial-products}
+## 3. Spatial Products (**`aksdb-grids-10m`**) {#spatial-products}
 
 Statewide 10 m resolution spatial predictions of near-surface permafrost, peatland extent and depth, USDA Soil Taxonomy orders, and non-soil masks.
 
