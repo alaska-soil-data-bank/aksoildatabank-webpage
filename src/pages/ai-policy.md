@@ -15,18 +15,18 @@ description: How the Alaska Soil Data Bank project uses, and does not use, gener
 
 The Alaska Soil Data Bank (AKSDB) is committed to scientific transparency, open science, and peer trust. As computational tools and Large Language Models (LLMs) become integrated into scientific workflows, establishing clear, auditable boundaries for their use is essential to maintain public confidence.
 
-This policy outlines where AI assistance is transparently integrated into computational workflows and where it is strictly prohibited.
+This policy outlines where AI assistance is transparently integrated into workflows and where it is strictly prohibited.
 
 ---
 
 ## 1. Permitted Uses of Generative AI & LLMs
 
-Generative AI and LLM tools are utilized as software development accelerators, brainstorming partners, and technical documentation assistants. Permitted uses include:
+Generative AI and LLM tools are utilized as code development accelerators and technical documentation assistants. Permitted uses include:
 
-* **Code & Scripting Infrastructure:** Writing and optimizing Python, R, SQL, and Bash scripts for data ingestion, schema validation, geospatial transformations, and automated GitHub Actions workflows.
-* **Technical Schema & Data Modeling:** Brainstorming table relational structures, drafting JSON schemas for 2D pedon vector models, and constructing initial crosswalk dictionaries (e.g., WoSIS to AKSDB method alignments).
-* **Web Infrastructure & Layout Templating:** Drafting website layouts, Astro component structures, Markdown pages (`.md`), and standard operational documentation that requires continuous automated updating.
-* **Summarization & Material Consolidation:** Consolidating extensive technical specifications, summarizing multi-document software release notes, and refining developer handoff guides (`CLAUDE.md`, `README.md`).
+* **Code & Scripting Infrastructure:** Optimizing and refactoring Python, R, SQL, and Bash scripts for data ingestion, schema validation, geospatial transformations, and automated GitHub Actions workflows.
+* **Technical Schema & Data Modeling:** Brainstorming table relational structures and constructing initial crosswalk dictionaries (e.g., WoSIS to AKSDB method alignments).
+* **Web Infrastructure & Layout Templating:** Drafting website layouts, including Astro component structures, Markdown pages (`.md`), and standard operational documentation that requires automated updating with new versions.
+* **Summarization & Material Consolidation:** Consolidating extensive technical specifications and summarizing multi-document software release notes.
 
 ---
 
@@ -45,9 +45,8 @@ To guarantee that scientific conclusions, pedological interpretations, and prose
 
 We distinguish between **operational web documentation** and **peer-reviewed scientific manuscripts**:
 
-| Dimension | Webpages & Technical Documentation | Scientific Manuscripts & Preprints |
+| Component | Webpages & Technical Documentation (*Operational user guidance, layout navigation, dynamic build tables*) | Scientific Manuscripts & Preprints |
 | :--- | :--- | :--- |
-| **Primary Role** | Operational user guidance, layout navigation, dynamic build tables. | Rigorous scientific synthesis, empirical evaluation, pedological theory. |
 | **AI Engagement** | High (Templating, layout drafting, automated pipeline reporting). | **Zero prose generation** (Human-authored; AI limited to outline brainstorming). |
 | **Auditability** | Public GitHub repo (`aksoildatabank-webpage`). | Public Git commit log, live Overleaf read-only link, and Obsidian scratchpad. |
 | **Update Mechanism** | Semi-automated builds (Astro, GitHub Actions). | Fully manual human revisions with tagged release DOIs. |
