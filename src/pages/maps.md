@@ -88,8 +88,8 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 
 | Release Version | Target Date | Spatial Resolution | CRS Projection | Data Access Endpoints | Associated Manuscripts & Specs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v0.1.7`** *(Current)* | Oct 2026 | 10 m | EPSG:3338 | • [Box COG Mirror](https://box.com)<br>• [GitHub Code](https://github.com) | • **Changelog:** `CHANGELOG.md`<br>• **Draft Paper:** [ESSD 10m Spatial Grids](/versions#spatial-products) |
-| **`v1.0.0`** *(Public)* | Q2 2027 | 10 m | EPSG:3338 | • [NSF Arctic Data Center Vault](https://arcticdata.io) *forthcoming*<br> • [Zenodo DOI](https://zenodo.org) *forthcoming* | • **Journal Target:** *Earth System Science Data* |
+| **`v0.1.7`** *(Current)* | Oct 2026 | 10 m | EPSG:3338 | • Box COG Mirror<br>• GitHub Code Repository<br>• [Launch Web Map App](https://maps.aksoildatabank.org)| • **Changelog:** `CHANGELOG.md`<br>• **Draft Paper:** [ESSD 10m Spatial Grids](/versions#spatial-products) |
+| **`v1.0.0`** *(Public)* | Q2 2027 | 10 m | EPSG:3338 | • [Zenodo DOI](https://zenodo.org) *forthcoming* | • **Journal Target:** *Earth System Science Data* |
 
 ---
 
@@ -97,7 +97,7 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 
 ```bibtex
 @dataset{aksdb_dsm_10m_2026,
-  author       = {Jelinski, Nicolas A. and Contributors},
+  author       = {Alaska Soil Databank Working Group},
   title        = {Alaska Soil Data Bank (Alaska-DSM 10m): Statewide 10-meter Digital Soil Maps of Near-Surface Permafrost, Peat Distribution, and US Soil Taxonomy Classes},
   publisher    = {Zenodo},
   version      = {v0.1.7},

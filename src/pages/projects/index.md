@@ -10,14 +10,14 @@ The **Alaska Soil Data Bank (AKSDB)** portfolio spans both **Statewide Flagship 
 
 ---
 
-## Portfolio Summary Matrix
+## Summary Matrix
 
 | Project Identifier | Project Name | Scope & Extent | Profile / Sample Count | Primary Product & Link | Access Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`aksdb-point`** | **Statewide Soil Profile Database** | Statewide Alaska | 8,000+ Profiles / 35,000+ Samples | **[Explore Database & Schema →](/database)** | Public (CC-BY 4.0) |
-| **`alaska-dsm-10m`** | **Statewide 10 m Digital Soil Mapping** | Statewide Alaska (1.5M km²) | 10 m Spatial Grids (COG) | **[Explore Spatial Maps →](/maps)** | Public (CC-BY 4.0) |
-| **`lower-kenai-peatlands`** | **Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project →] <!-- (/projects/lower-kenai)** --> | Public (CC-BY 4.0) |
-| **`bonanza-creek-lter`** | **Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project →] <!-- (/projects/bonanza-creek)** --> | Public (CC-BY 4.0) |
+| **`aksdb-grids-10m`** | **Statewide 10 m Digital Soil Mapping** | Statewide Alaska (1.5M km²) | 10 m Spatial Grids (COG) | **[Explore Spatial Maps →](/maps)** | Public (CC-BY 4.0) |
+| **`lower-kenai-peatlands`** | **Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/lower-kenai)** --> | Public (CC-BY 4.0) |
+| **`bonanza-creek-lter`** | **Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/bonanza-creek)** --> | Public (CC-BY 4.0) |
 
 ---
 
@@ -25,12 +25,12 @@ The **Alaska Soil Data Bank (AKSDB)** portfolio spans both **Statewide Flagship 
 
 Statewide initiatives establish the foundational data architecture, standardized relational schemas, and baseline 10 m spatial predictions across all Alaska ecoregions.
 
-### AKSDB-Point: Statewide Harmonized Soil Profile Database (`v0.1.1`)
+### aksdb-point: Statewide Harmonized Soil Profile Database (`v0.1.1`)
 * **Project Scope:** Statewide Alaska
 * **Core Contribution:** > 35,000+ rescued and harmonized soil profile and permafrost observation locations, 16-table relational schema (`v0.2.1`), 1,703 analytical method terms mapped to 5 orthogonal use-time facets, and deterministic UUIDv5 lineage.
 * **Crosslinks:** **[Explore Database, Schema ERDs, & Method Facets →](/database)**
 
-### Alaska-DSM 10m: Statewide Digital Soil Predictions (`v0.1.7`)
+### aksdb-grids-10m: Statewide Digital Soil Predictions (`v0.1.7`)
 * **Project Scope:** Statewide Alaska continuous 10 m raster grids.
 * **Core Contribution:** 10 m resolution predictions for near-surface permafrost presence, shallow and deep peat presence, US Soil Taxonomy suborders, as well as a project-specific non-soil mask (`v5`).
 * **Crosslinks:** **[Explore Interactive Web Map & Cloud Optimized GeoTIFFs →](/maps)**
@@ -44,12 +44,12 @@ Regional projects focus on high-density data rescue, local partnerships, specifi
 ### Lower Kenai Peatland Synthesis and Carbon Mapping (`lower-kenai-peatlands`)
 * **Location:** Lower Kenai Peninsula, Southcentral Alaska.
 * **Focus:** Peatland distribution, peat depth, and peatland carbon stocks.
-* **Crosslinks:** **[Read Lower Kenai Peatland Project Documentation →] <!-- (/projects/lower-kenai)** -->
+* **Crosslinks:** **[Read Lower Kenai Peatland Project Documentation → *Forthcoming*] <!-- (/projects/lower-kenai)** -->
 
 ### Bonanza Creek LTER Dynamic Soil Properties (DSP) Project (`bonanza-creek-lter`)
 * **Location:** Interior Alaska Boreal Forest (Tanana Flats, Caribou-Poker Creeks Research Watershed).
 * **Focus:** Long-term data rescue and harmonization, integration of dynamic temperature and moisture datasets.
-* **Corsslinks:** **[Read Bonanza Creek LTER DSP Project Documentation →] <!-- (/projects/bonanza-creek)** -->
+* **Corsslinks:** **[Read Bonanza Creek LTER DSP Project Documentation → *Forthcoming*] <!-- (/projects/bonanza-creek)** -->
 
 ---
 

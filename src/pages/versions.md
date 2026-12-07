@@ -30,7 +30,7 @@ The harmonized compilation of harmonized historical, thesis, agency, and researc
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **`aksdb-point`**<br> | **v0.1.1** | Candidate Build | • GitHub Ingest Repo<br>• Box GeoPackage Download (for `aksdb-point-public` br>• NSF Arctic Data Center Vault (for `aksdb-point-public`) | • **Draft Outline:** [Point Data Descriptor](/drafts/paper-2-point-data.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Journal Target:** *Earth System Science Data (ESSD)* |
+| **`aksdb-point`**<br> | **v0.1.1** | Candidate Build | • GitHub Ingest Repo<br>• Box GeoPackage Download (for `aksdb-point-public` br> | • **Draft Outline:** [Point Data Descriptor](/drafts/paper-2-point-data.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Journal Target:** *Earth System Science Data (ESSD)* |
 
 * **Database Coverage:** > 35,000+ profiles harmonized through a 7-stage curation pipeline with deterministic UUIDv5 record provenance and CRediT curator attribution.
 
@@ -42,7 +42,7 @@ Statewide 10 m resolution spatial predictions of near-surface permafrost, peatla
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• Map Explorer | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link], [Git Audit Log]<br>• **Changelog:** View CHANGELOG.md |
+| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• [Map Explorer](https://maps.aksoildatabank.org) | • **Draft Outline:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link], [Git Audit Log]<br>• **Changelog:** View CHANGELOG.md |
 
 * **Modeling Stack:** 3-model machine learning ensemble (CatBoost + Random Forest + GBM) trained on 175 terrain, Dynamic World, and disturbance covariates under non-soil mask v5.
 

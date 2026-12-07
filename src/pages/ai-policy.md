@@ -37,7 +37,7 @@ To guarantee that scientific conclusions, pedological interpretations, and prose
 * **No AI-Generated Scientific Manuscripts:** Generative AI is **strictly prohibited** from writing prose, drafting sections, or generating content for peer-reviewed journal manuscripts (e.g., submissions to *Computers & Geosciences*, *Earth System Science Data*, or *Environmental Research Letters*).
 * **Outlining & Brainstorming Only:** LLMs may be used during the initial conceptual phase to brainstorm section headings or review outline completeness. Once manuscript writing begins, all prose, synthesis, and discussion are authored entirely by human researchers.
 * **Auditable Writing Trail:** All working manuscript drafts are developed in public Overleaf projects synced directly to public GitHub repositories. Line-by-line Git commit logs provide an immutable, timestamped audit trail proving human authorship, thought evolution, and editing history.
-* **No Synthetic Data Generation:** Generative AI tools are strictly forbidden from fabricating, imputing, or synthesizing soil profile observations, laboratory properties, spatial prediction rasters, or validation statistics. All data products are strictly grounded in empirical observations and transparent mathematical models.
+* **No Synthetic Data Generation:** Soil profile observations, laboratory properties, spatial prediction rasters, and validation statistics are human curated and verified data products that are strictly grounded in empirical observations and transparent models. The AKSDB harmonization workflow is fully transparent from raw data source to harmonized product through the use of reproducible Python scripts.
 
 ---
 
@@ -47,7 +47,7 @@ We distinguish between **operational web documentation** and **peer-reviewed sci
 
 | Component | Webpages & Technical Documentation (*Operational user guidance, layout navigation, dynamic build tables*) | Scientific Manuscripts & Preprints |
 | :--- | :--- | :--- |
-| **AI Engagement** | High (Templating, layout drafting, automated pipeline reporting). | **Zero prose generation** (Human-authored; AI limited to outline brainstorming). |
+| **AI Engagement** | High (Templating, layout drafting, automated pipeline reporting). | **Zero prose generation** (Human-authored). |
 | **Auditability** | Public GitHub repo (`aksoildatabank-webpage`). | Public Git commit log, live Overleaf read-only link, and Obsidian scratchpad. |
 | **Update Mechanism** | Semi-automated builds (Astro, GitHub Actions). | Fully manual human revisions with tagged release DOIs. |
 
