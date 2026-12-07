@@ -14,8 +14,8 @@ description: "Field-by-field data dictionary for the AKSDB relational schema."
 
 <div class="callout draft-banner">
 
-**First draft of the report template.** Section headings and generated tables are in place;
-passages in *[brackets]* are still to be written. Not for circulation.
+**First draft of the schema report template - automatically generated when a new schema update is committed.** Section headings and generated tables are in place;
+passages in *[brackets]* are still to be written. DRAFT.
 
 </div>
 
