@@ -1,5 +1,25 @@
 # AK Soil Databank Website — Project Handoff
 
+> **Update, December 2026: parts of this document are out of date.** It
+> records the original July 2026 build and design decisions, which still
+> apply (stack, Cloudflare Pages deployment, typography, logo, hero slider).
+> The site structure has since changed:
+>
+> - **Nav** is now Home · Database · Maps · Projects · Versions · Policies
+>   (not Home · Map · Database · Resources). There is no `/map` or
+>   `/resources` page; ignore the sections below that plan them.
+> - **Built pages:** `/database`, `/database/schema-reference` (generated),
+>   `/maps`, `/projects` (+ `lower-kenai`, `bonanza-creek`), `/versions`,
+>   `/policies`, `/ai-policy`, `/contact`. Interior pages use
+>   `src/layouts/PageLayout.astro`.
+> - **Contacts** are the Working Group Co-Chairs (Nic Jelinski, Megan
+>   Andersen), listed on `/contact`.
+> - The nav stacks under the logo below **880px** (was 760px).
+>
+> For current routes, conventions, and known 404s, see `AGENTS.md`
+> (also read as `CLAUDE.md`).
+
+
 **Last updated:** 2026-07-30  
 **Project:** AK Soil Databank website  
 **Repository:** `aksoildatabank-webpage`  

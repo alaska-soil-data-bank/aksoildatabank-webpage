@@ -1,46 +1,51 @@
-# Astro Starter Kit: Basics
+# Alaska Soil Data Bank website
+
+Source for [aksoildatabank.org](https://aksoildatabank.org), the web portal of the
+Alaska Soil Data Bank (AKSDB). It is a static [Astro](https://astro.build) site,
+deployed automatically by Cloudflare Pages on every push to `main`.
+
+## Site structure
+
+| Route | Source (`src/pages/`) |
+| :--- | :--- |
+| `/` | `index.astro` (hero, map slider, overview) |
+| `/database` | `database.md` |
+| `/database/schema-reference` | `database/schema-reference.md` (generated, see below) |
+| `/maps` | `maps.md` (interactive viewer: [maps.aksoildatabank.org](https://maps.aksoildatabank.org)) |
+| `/projects` | `projects/index.md`, plus one page per project |
+| `/versions` | `versions.md` |
+| `/policies` | `policies/index.md` |
+| `/ai-policy` | `ai-policy.md` |
+| `/contact` | `contact.astro` |
+
+Interior pages share `src/layouts/PageLayout.astro` (navbar, footer, prose and
+table styles). Markdown pages select it in their frontmatter:
+
+```markdown
+---
+layout: ../layouts/PageLayout.astro
+title: Page Title | AK Soil Databank
+description: One-sentence summary for search results.
+---
+```
+
+Headings can set their own anchors (`## Schema {#schema}`), so links like
+`/versions#schema` stay stable when headings are reworded.
+
+## Schema reference
+
+`src/pages/database/schema-reference.md` is generated from the AKSDB schema
+report. Do not edit it by hand. After rebuilding the report, run:
 
 ```sh
-npm create astro@latest -- --template basics
+python3 scripts/import_schema_reference.py [path/to/aksdb-schema-reference.md]
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Development
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```sh
+npm install
+npm run dev      # local server at http://localhost:4321
+npm run build    # production build into ./dist/
+npm run preview  # serve the production build locally
 ```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).

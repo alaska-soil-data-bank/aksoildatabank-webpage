@@ -25,6 +25,31 @@ const {
   </head>
 
   <body>
+    <!-- Site-wide construction notice. Stays pinned to the top while scrolling.
+         Edit the text here, or delete this element (and its style) to remove it. -->
+    <p class="site-notice" role="note">
+      <strong>DEC2026:</strong> AKSDB web resources are under active construction.
+      Some content and functionality is still being added.
+    </p>
     <slot />
   </body>
 </html>
+
+<style>
+  .site-notice {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    margin: 0;
+    padding: 0.32rem 1rem;
+
+    background: #f6e7b0;
+    border-bottom: 1px solid #d9c27a;
+    color: #4a3d12;
+
+    font-size: 0.82rem;
+    line-height: 1.35;
+    text-align: center;
+  }
+</style>
