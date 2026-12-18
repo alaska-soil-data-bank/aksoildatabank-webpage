@@ -6,7 +6,7 @@ description: Statewide and regional projects of the Alaska Soil Data Bank.
 
 # Projects Directory — Alaska Soil Data Bank (AKSDB)
 
-The **Alaska Soil Data Bank (AKSDB)** portfolio spans both **Statewide Flagship Infrastructure Projects** that deliver harmonized point databases and high-resolution spatial prediction grids across the entire state of Alaska, as well as **Focal Regional Projects** developed in partnership with regional long-term research programs, field stations, and indigenous land management entities.
+**Alaska Soil Data Bank (AKSDB)** projects span both **Statewide Flagship Projects** that deliver harmonized point databases and high-resolution spatial prediction grids across the entire state of Alaska, as well as **Focal Regional Projects** developed in partnership with regional research projects or management entities.
 
 ---
 
@@ -14,10 +14,10 @@ The **Alaska Soil Data Bank (AKSDB)** portfolio spans both **Statewide Flagship 
 
 | Project Identifier | Project Name | Scope & Extent | Profile / Sample Count | Primary Product & Link | Access Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`aksdb-point`** | **Statewide Soil Profile Database** | Statewide Alaska | 8,000+ Profiles / 35,000+ Samples | **[Explore Database & Schema →](/database)** | Public (CC-BY 4.0) |
-| **`aksdb-grids-10m`** | **Statewide 10 m Digital Soil Mapping** | Statewide Alaska (1.5M km²) | 10 m Spatial Grids (COG) | **[Explore Spatial Maps →](/maps)** | Public (CC-BY 4.0) |
-| **`lower-kenai-peatlands`** | **Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/lower-kenai)** --> | Public (CC-BY 4.0) |
-| **`bonanza-creek-lter`** | **Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/bonanza-creek)** --> | Public (CC-BY 4.0) |
+| **`aksdb-point`** | **Statewide - Soil Profile Database** | Statewide Alaska | 8,000+ Profiles / 35,000+ Samples | **[Explore Database & Schema →](/database)** | Public (CC-BY 4.0) |
+| **`aksdb-grids-10m`** | **Statewide - 10 m Digital Soil Mapping** | Statewide Alaska (1.5M km²) | 10 m Spatial Grids (COG) | **[Explore Spatial Maps →](/maps)** | Public (CC-BY 4.0) |
+| **`lower-kenai-peatlands`** | **Regional - Lower Kenai Peatland Synthesis** | Kenai Lowlands, AK | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/lower-kenai)** --> | Public (CC-BY 4.0) |
+| **`bonanza-creek-lter`** | **Regional - Bonanza Creek LTER Profile DB** | Interior Alaska Boreal Forest | *TBD* | **[View Regional Project → *Forthcoming*] <!-- (/projects/bonanza-creek)** --> | Public (CC-BY 4.0) |
 
 ---
 
