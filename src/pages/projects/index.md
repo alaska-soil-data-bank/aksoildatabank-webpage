@@ -27,7 +27,7 @@ Statewide initiatives establish the foundational data architecture, standardized
 
 ### aksdb-point: Statewide Harmonized Soil Profile Database (`v0.1.1`)
 * **Project Scope:** Statewide Alaska
-* **Core Contribution:** > 35,000+ rescued and harmonized soil profile and permafrost observation locations, 16-table relational schema (`v0.2.1`), 1,703 analytical method terms mapped to 5 orthogonal use-time facets, and deterministic UUIDv5 lineage.
+* **Core Contribution:** > 35,000+ rescued and harmonized soil profile and permafrost observation locations, 16-table relational schema (`v0.2.1`), 1,703 analytical method terms, and deterministic UUIDv5 lineage.
 * **Crosslinks:** **[Explore Database, Schema ERDs, & Method Facets →](/database)**
 
 ### aksdb-grids-10m: Statewide Digital Soil Predictions (`v0.1.7`)
