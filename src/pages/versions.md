@@ -18,7 +18,7 @@ The relational data model, orthogonal method-facet taxonomy, SKOS domain vocabul
 
 | Component / Target | Current Version | Release Status | Primary Code & Spec Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **`aksdb-schema`**<br>*(Relational Data Model)* | **v0.2.1** | Active Dev | • GitHub Schema Repo<br>• Zenodo Archive Placeholder | • **Draft Manuscript:** [Data Model](/drafts/paper-1-schema.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Schema Specification:** Zenodo Tech Report PDF |
+| **`aksdb-schema`**<br>*(Relational Data Model)* | **v0.2.1** | Active Dev | • GitHub Schema Repo<br>• Zenodo Archive Placeholder | • **Draft Manuscript:** [Data Model](/drafts/paper-1-schema.pdf)<br>• **Live Paper:** Overleaf Read-Only Link<br>• **Schema Specification:** Zenodo Tech Report PDF<br> • **Supporting Manuscript - Cryostructure Harmonization** [Andersen et al., 2026](https://acsess.onlinelibrary.wiley.com/doi/10.1002/saj2.70182)<br>|
 
 * **Key Innovations:** 16 normalized relational tables, `horizon_component` sub-horizon facies decoupling, 5-facet analytical method encoding, and JSON 2D pedon morphology models.
 
