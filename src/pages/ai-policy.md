@@ -57,4 +57,4 @@ We distinguish between **operational web documentation** and **peer-reviewed sci
 
 Every peer-reviewed publication originating from the AKSDB project includes a formal transparency statement acknowledging this policy:
 
-> *"**Human Authorship & Auditability Statement:** This manuscript was authored transparently in the open. The live working draft, unedited commit history, and complete audit trail demonstrating 100% human writing, thought evolution, and scratch analyses are publicly accessible via our Open Science hub."*
+> *"**Human Authorship & Auditability Statement:** This manuscript was authored transparently in the open. The live working draft, unedited commit history, and complete audit trail demonstrating 100% human writing and thought evolution/revisions are publicly accessible via our manuscript-specific GitHub repositories linked to Overleaf drafts."*
