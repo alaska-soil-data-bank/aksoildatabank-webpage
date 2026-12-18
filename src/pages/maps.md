@@ -88,7 +88,7 @@ For detailed version tracking, checksums, and permanent DOIs across releases, vi
 
 | Release Version | Target Date | Spatial Resolution | CRS Projection | Data Access Endpoints | Associated Manuscripts & Specs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v1.0.0`** *(Public)* | Q2 2027 | 10 m | EPSG:3338 | • Zenodo DOI *forthcoming* | • **Journal Target:** *Earth System Science Data* |
+| **`v1.0.0`** *(Public)* | Q1 2027 | 10 m | EPSG:3338 | • Zenodo DOI *forthcoming* | • **Journal Target:** *Earth System Science Data* |
 | **`v0.1.7`** *(Current)* | Oct 2026 | 10 m | EPSG:3338 | • Box COG Mirror<br>• GitHub Code Repository<br>• [Launch Web Map App](https://maps.aksoildatabank.org)| • **Changelog:** `CHANGELOG.md`<br>• **Draft Paper:** [ESSD 10m Spatial Grids](/versions#spatial-products) |
 
 ---
