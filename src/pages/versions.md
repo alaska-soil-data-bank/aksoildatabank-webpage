@@ -42,7 +42,8 @@ Statewide 10 m resolution spatial predictions of near-surface permafrost, peatla
 
 | Component / Target | Current Version | Release Status | Primary Data & Code Endpoints | Associated Documents & Draft Deliverables |
 | :--- | :--- | :--- | :--- | :--- |
-| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.7** | Candidate Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• [Map Explorer](https://maps.aksoildatabank.org) | • **Draft Manuscript:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link], [Git Audit Log]<br>• **Changelog:** View CHANGELOG.md |
+| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.7** | Production Build | • GitHub ML Modeling Repo<br>• Box COG Raster Mirror<br>• [Map Explorer](https://maps.aksoildatabank.org) | • **Draft Manuscript:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link], [Git Audit Log]<br>• **Changelog:** View CHANGELOG.md |
+| **`aksdb-grids-10m`**<br>*(Statewide Grids)* | **v0.1.0** | Preliminary Build | • [Lin et al., 2025](https://arxiv.org/abs/2506.17302)<br>• [Lin et al., 2026](https://drive.google.com/file/d/1fpe_hijIEL4CEwhRPTm6h8FvzixoQIUy/view) | • **Draft Manuscript:** [Alaska-DSM 10m Spatial Product Suite](/drafts/paper-3-spatial-dsm.pdf)<br>• **Live Paper:** [Overleaf Read-Only Link], [Git Audit Log]<br>• **Changelog:** View CHANGELOG.md |
 
 * **Modeling Stack:** 3-model machine learning ensemble (CatBoost + Random Forest + GBM) trained on 175 terrain, Dynamic World, and disturbance covariates under non-soil mask v5.
 
